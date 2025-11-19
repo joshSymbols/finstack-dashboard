@@ -7,3 +7,6 @@
 - [x] Verify dark mode toggle functionality
 - [x] Verify chart rendering
 - [x] Verify transaction sorting functionality
+
+- [ ] Create GitHub repository for the project
+- [ ] Push code to GitHub
